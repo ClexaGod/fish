@@ -10,3 +10,4 @@ a { color: var(--pirinc); }
 li { margin: 4px 0; }
 nav { font-size: 14px; margin-bottom: 24px; }
 nav a { margin-right: 14px; }
+nav a.dil { float: right; margin-right: 0; }

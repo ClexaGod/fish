@@ -1,5 +1,14 @@
 <!doctype html>
 <meta charset="utf-8">
-<meta http-equiv="refresh" content="0; url=gizlilik/">
 <title>Olta</title>
-<a href="gizlilik/">Gizlilik Politikası</a>
+<script>
+// The pages' front door: the privacy policy in the reader's language.
+(function () {
+    var kept = null;
+    try { kept = localStorage.getItem('olta-dil'); } catch (e) {}
+    var phone = ((navigator.languages && navigator.languages[0]) || navigator.language || 'en').toLowerCase();
+    location.replace((kept || (phone.slice(0, 2) === 'tr' ? 'tr' : 'en')) === 'tr' ? 'gizlilik/' : 'en/privacy/');
+})();
+</script>
+<noscript><meta http-equiv="refresh" content="0; url=gizlilik/"></noscript>
+<a href="gizlilik/">Gizlilik Politikası</a> · <a href="en/privacy/">Privacy Policy</a>
